@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 224" width="1040" height="224">
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#0a1935"/><stop offset="1" stop-color="#123f50"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#88eae1" opacity=".16"/></pattern>
+  </defs>
+  <rect width="1040" height="224" rx="26" fill="url(#bg)"/>
+  <rect width="1040" height="224" rx="26" fill="url(#dots)"/>
+  <g transform="translate(48 32)">
+    <circle cx="80" cy="80" r="78" fill="#081a30" stroke="#56e6ca" stroke-width="3"/>
+    <path d="M22 79 Q49 90 70 79 A36 36 0 1 1 122 88 Q133 126 83 130 Q30 132 22 79" fill="#ffcf50"/>
+    <path d="M117 63 L146 71 Q143 84 117 81 Q110 75 117 63" fill="#ff804c"/>
+    <circle cx="103" cy="56" r="5" fill="#112238"/>
+    <path d="M47 96 Q78 85 93 103 Q81 126 47 96" fill="#fff0a9"/>
+    <path d="M34 41h20m-10-10v20" stroke="#63ecd2" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+    <text x="248" y="74" fill="#69edd6" font-size="16" font-weight="700" letter-spacing="4">SWITCH HOMEBREW</text>
+    <text x="244" y="138" font-size="60" font-weight="700" fill="#f7fbff">DuckNX Team</text>
+    <text x="248" y="177" fill="#c6e2eb" font-size="20">Tools for your handheld, built around the way you play.</text>
+  </g>
+  <g fill="none" stroke="#63e6ca" stroke-width="3" opacity=".52" transform="translate(907 107) rotate(-15)">
+    <circle cx="0" cy="-36" r="13"/><circle cx="0" cy="36" r="13"/><circle cx="36" cy="0" r="13"/><circle cx="-36" cy="0" r="13"/>
+  </g>
+</svg>
