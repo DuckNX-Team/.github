@@ -1,0 +1,26 @@
+name: Check team profile
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Check README and banner
+        shell: python
+        run: |
+          from pathlib import Path
+          from xml.etree import ElementTree
+          readme = Path("profile/README.md").read_text(encoding="utf-8")
+          if "https://raw.githubusercontent.com/DuckNX-Team/.github/main/profile/banner.svg" not in readme:
+              raise SystemExit("Missing team banner link in profile/README.md")
+          if ElementTree.parse("profile/banner.svg").getroot().tag != "{http://www.w3.org/2000/svg}svg":
+              raise SystemExit("Invalid SVG banner")
